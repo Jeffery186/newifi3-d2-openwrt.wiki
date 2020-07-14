@@ -7,12 +7,16 @@ kenzok8软件包：https://github.com/kenzok8/openwrt-packages
 jd签到：https://github.com/jerrykuku/luci-app-jd-dailybonus
 
 luci-app-clash：https://github.com/frainzy1477/luci-app-clash
+
 openclash：https://github.com/vernesong/OpenClash/
+
 clash：https://github.com/Dreamacro/clash/
+
 luci-app-koolproxy：https://github.com/openwrt-develop/luci-app-koolproxy
 
 参考：
 https://p3terx.com/
+
 小怪人：https://blog.vwert.com/router/lede-make-your-self.html     
 
 安装7zip：sudo apt-get install p7zip
