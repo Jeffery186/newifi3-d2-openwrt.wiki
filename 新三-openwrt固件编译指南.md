@@ -14,6 +14,8 @@ clash：https://github.com/Dreamacro/clash/
 
 luci-app-koolproxy：https://github.com/openwrt-develop/luci-app-koolproxy
 
+aliddns:https://github.com/honwen/luci-app-aliddns
+
 参考：
 https://p3terx.com/
 
