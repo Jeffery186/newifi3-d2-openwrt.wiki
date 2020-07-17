@@ -23,6 +23,8 @@ https://p3terx.com/
 
 小怪人：https://blog.vwert.com/router/lede-make-your-self.html     
 
+https://icecoland.com/2019/09/18/googlecloud-lean-lede/
+
 安装7zip：sudo apt-get install p7zip
 
 7zr a -t7z -r bin.7z -p123456 ~/op19/bin/*
