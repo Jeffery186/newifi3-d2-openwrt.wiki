@@ -16,6 +16,8 @@ luci-app-koolproxy：https://github.com/openwrt-develop/luci-app-koolproxy
 
 aliddns:https://github.com/honwen/luci-app-aliddns
 
+make -j8 V=s
+
 参考：
 https://p3terx.com/
 
