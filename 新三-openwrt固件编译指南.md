@@ -1,3 +1,5 @@
+不要用root权限！
+
 C大源码：https://github.com/coolsnowwolf/lede
 
 L大源码：https://github.com/Lienol/openwrt
