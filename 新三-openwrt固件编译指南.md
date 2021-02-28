@@ -34,3 +34,5 @@ https://icecoland.com/2019/09/18/googlecloud-lean-lede/
 7z a bin.7z ~/op19/bin/*
 
 rclone copy op19/bin.7z gdrive:op19/Lienol-0714-2
+
+https://github.com/281677160/build-openwrt
